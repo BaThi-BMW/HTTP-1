@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Sơ đồ Request - Response</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      line-height: 1.6;
+      background-color: #f4f4f9;
+      padding: 20px;
+    }
+    h1 {
+      text-align: center;
+      color: #333;
+    }
+    .process-list {
+      max-width: 600px;
+      margin: 0 auto;
+      padding: 0;
+      list-style: none;
+    }
+    .process-step {
+      background: #fff;
+      margin-bottom: 15px;
+      padding: 15px 20px;
+      border-left: 5px solid #007bff;
+      border-radius: 4px;
+      box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+    }
+    .step-title {
+      font-weight: bold;
+      color: #007bff;
+      font-size: 1.1em;
+    }
+  </style>
+</head>
+<body>
+
+  <h1>Sơ đồ quy trình Request - Response trên Web</h1>
+  
+  <ol class="process-list">
+    <li class="process-step">
+      <div class="step-title">Bước 1: Client request</div>
+      <p>Trình duyệt của người dùng gửi yêu cầu (HTTP Request) chứa URL đến máy chủ để đòi hỏi tài nguyên.</p>
+    </li>
+    <li class="process-step">
+      <div class="step-title">Bước 2: Server xử lý</div>
+      <p>Máy chủ tiếp nhận yêu cầu, phân tích thông tin và tìm kiếm hoặc xử lý dữ liệu phù hợp trong hệ thống.</p>
+    </li>
+    <li class="process-step">
+      <div class="step-title">Bước 3: Server response</div>
+      <p>Máy chủ đóng gói kết quả thành một phản hồi (HTTP Response) kèm mã trạng thái rồi gửi ngược lại cho client.</p>
+    </li>
+    <li class="process-step">
+      <div class="step-title">Bước 4: Browser hiển thị</div>
+      <p>Trình duyệt nhận gói dữ liệu (HTML, CSS, JS), tiến hành phân tích cấu trúc DOM/CSSOM và render giao diện trực quan cho người dùng.</p>
+    </li>
+  </ol>
+
+  </body>
+</html>
